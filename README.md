@@ -13,7 +13,8 @@ You need to own Minecraft: Java Edition. The launcher and the pack are free.
    ```
    https://raw.githubusercontent.com/daniel683487/dan-smp-pack/main/Dan-SMP.mrpack
    ```
-4. Prism lists mods it doesn't know, because Skill Tree is made for this server. Accept it.
+4. An "Easy There!" window lists the Skill Tree mod, because it is made just for this server. Wait
+   three seconds, tick **I trust this modpack**, and press **OK**.
 5. Open **Dan-SMP** and press Play. The first start takes a few minutes.
 
 ## Update
