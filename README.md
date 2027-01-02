@@ -1,6 +1,6 @@
 # Dan SMP modpack
 
-Everything you need to join Dan SMP (currently version 0.34.0, for Minecraft Java Edition 26.4.1).
+Everything you need to join Dan SMP (currently version 0.35.1, for Minecraft Java Edition 26.4.1).
 You need to own Minecraft: Java Edition. The launcher and the pack are free.
 
 ## Install
